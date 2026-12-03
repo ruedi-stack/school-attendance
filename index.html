@@ -1136,11 +1136,12 @@
                 const defaultRecords = [];
             ];
 
-            const initialTeachers = [
-                { id: 'T01', name: 'อ.สมชาย ใจดี', dept: 'กลุ่มสาระฯ คณิตศาสตร์', subject: 'คณิตศาสตร์พื้นฐาน (ค32101)' },
-                { id: 'T02', name: 'อ.วิภาดา รักษ์เรียน', dept: 'กลุ่มสาระฯ วิทยาศาสตร์', subject: 'ฟิสิกส์พื้นฐาน (ว32101)' },
-                { id: 'T03', name: 'อ.ณัฐพล สอนดี', dept: 'กลุ่มสาระฯ ภาษาต่างประเทศ', subject: 'ภาษาอังกฤษเพื่อการสื่อสาร (อ32101)' }
-            ];
+            function seedInitialData() {
+            localStorage.setItem(STORAGE_KEYS.STUDENTS, JSON.stringify([]));
+            localStorage.setItem(STORAGE_KEYS.TEACHERS, JSON.stringify([]));
+            localStorage.setItem(STORAGE_KEYS.RECORDS, JSON.stringify([]));
+            localStorage.setItem(STORAGE_KEYS.ASSESSMENTS, JSON.stringify([]));
+        }
 
             const today = getLocalDateString(0);
             const yesterday = getLocalDateString(-1);
