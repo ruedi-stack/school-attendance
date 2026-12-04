@@ -210,11 +210,11 @@
                     <div>
                         <div class="flex justify-between items-center mb-1.5">
                             <label class="block text-sm font-semibold text-slate-700">รหัสผ่านเข้าสู่ระบบ</label>
-                            <span class="text-[11px] text-slate-400">ค่าเริ่มต้น: 1234 (หรือตั้งใหม่ได้)</span>
+                            <span class="text-[11px] text-slate-400">กำหนดรหัสผ่านเพื่อเข้าใช้งาน</span>
                         </div>
                         <div class="relative">
                             <i data-lucide="lock" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5"></i>
-                            <input type="password" id="login-password" required value="1234" placeholder="กรอกรหัสผ่าน"
+                            <input type="password" id="login-password" required placeholder="กรอกหรือตั้งรหัสผ่านเข้าสู่ระบบ"
                                 class="w-full pl-10 pr-4 py-2.5 border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-navy-700 focus:border-navy-700 outline-none transition">
                         </div>
                     </div>
@@ -1120,7 +1120,7 @@
             sessionStorage.removeItem('school_current_user');
             document.getElementById('app-shell').classList.add('hidden');
             document.getElementById('login-screen').classList.remove('hidden');
-            document.getElementById('login-password').value = '1234';
+            document.getElementById('login-password').value = '';
         }
 
         // กำหนดเมนูและสิทธิ์การเข้าถึงตาม Role (รูปแบบ Top Navigation Tabs ตามภาพตัวอย่าง)
